@@ -47,6 +47,19 @@ A data-driven customer segmentation project using the **RFM model** (Recency, Fr
 
 **Insight:** Only **0.22%** of customers are High Value, while **90.48%** fall into Low Value, Inactive, or Lost segments — highlighting a strong Pareto pattern and clear opportunities for retention and reactivation campaigns.
 
+## 📈 Interactive Dashboard (Python)
+
+In addition to the SQL-based customer segmentation and Python analysis, I developed an interactive dashboard using **Python and Dash** to provide a visual and interactive overview of customer segmentation results.
+
+The dashboard presents key performance indicators (KPIs), customer segmentation, RFM distributions, and interactive visualizations to help explore customer behavior and identify actionable business insights.
+
+### Dashboard Preview
+
+<p align="center">
+  <img src="Dashboard.png" width="100%">
+</p>
+
+
 ## 🗂️ Repository Contents
 
 | File | Description |
@@ -60,6 +73,7 @@ A data-driven customer segmentation project using the **RFM model** (Recency, Fr
 1. Restore the **AdventureWorks2019** database in SQL Server.
 2. Run `RFMRezaiian.sql` to generate the segmented customer table.
 3. Export results and run `sqlRezaiian.ipynb` for analysis and charts.
+
 
 ## 📚 References
 
